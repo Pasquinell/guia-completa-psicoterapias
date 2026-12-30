@@ -1,6 +1,6 @@
-# Psicoterapias: guía de teorías
+# Psicoterapias: guía de enfoques
 
-Guía interactiva de las psicoterapias, teoría por teoría: 36 teorías en siete capítulos, de 1895 a 2006. Todo está en `index.html`.
+Guía interactiva de las psicoterapias, enfoque por enfoque: 36 enfoques en siete capítulos, de 1895 a 2006. Todo está en `index.html`.
 
 **Ver online:** https://pasquinell.github.io/guia-completa-psicoterapias/
 
